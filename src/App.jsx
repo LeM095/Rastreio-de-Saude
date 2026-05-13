@@ -55,11 +55,20 @@ export default function RastreioSaudePrototype() {
       });
     }
 
-    if (formData.tabagismo === 'Fuma atualmente') {
+    if (
+      formData.tabagismo === 'Fuma atualmente' ||
+      formData.tabagismo === 'Ex-tabagista'
+    ) {
       recs.push({
         title: 'Cessação do tabagismo',
         recommendation:
           'O tabagismo aumenta o risco cardiovascular, pulmonar e oncológico. Procure apoio para cessação.'
+      });
+
+      recs.push({
+        title: 'Rastreamento relacionado ao tabagismo',
+        recommendation:
+          'Tabagistas e ex-tabagistas devem manter acompanhamento e avaliação para câncer de boca, pulmão e faringe.'
       });
     }
 
@@ -176,7 +185,7 @@ export default function RastreioSaudePrototype() {
             <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
               <h2 className="text-2xl font-semibold mb-5 text-gray-800">Histórico Familiar</h2>
               <p className="text-sm text-gray-500 mb-3">
-                Existem casos de câncer em parentes de primeiro grau?
+                Existem casos de câncer em parentes de primeiro grau? (avós, pais e irmãos)
               </p>
 
               <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -315,7 +324,7 @@ export default function RastreioSaudePrototype() {
         </div>
 
         {/* RESULTADOS */}
-        <div className="bg-gradient-to-br from-gray-900 to-black text-white rounded-3xl shadow-2xl p-8 h-fit sticky top-6">
+        <div className="bg-gradient-to-br from-blue-900 to-blue-700 text-white rounded-3xl shadow-2xl p-8 h-fit sticky top-6">
           <h2 className="text-3xl font-bold mb-6">Resultados Personalizados</h2>
 
           <div className="space-y-4">
