@@ -86,36 +86,36 @@ export default function RastreioSaudePrototype() {
   
 
   return (
-    <div className="min-h-screen bg-gray-100 p-6">
-      <div className="max-w-6xl mx-auto grid lg:grid-cols-3 gap-6">
+    <div className="min-h-screen bg-white p-6">
+      <div className="max-w-7xl mx-auto grid lg:grid-cols-3 gap-8">
         {/* FORMULÁRIO */}
-        <div className="lg:col-span-2 bg-white rounded-3xl shadow-lg p-6">
-          <h1 className="text-3xl font-bold mb-2">Rastreio Preventivo em Saúde</h1>
-          <p className="text-gray-600 mb-6">
+        <div className="lg:col-span-2 bg-gradient-to-br from-white to-gray-50 rounded-3xl shadow-2xl border border-gray-100 p-8">
+          <h1 className="text-4xl font-bold mb-3 text-gray-900">Rastreio Preventivo em Saúde</h1>
+          <p className="text-gray-500 text-lg mb-8">
             Descubra exames preventivos e orientações de saúde com base nas suas respostas.
           </p>
 
           <div className="space-y-6">
             {/* Dados básicos */}
-            <section>
-              <h2 className="text-xl font-semibold mb-4">Dados Básicos</h2>
+            <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h2 className="text-2xl font-semibold mb-5 text-gray-800">Dados Básicos</h2>
               <div className="grid md:grid-cols-2 gap-4">
                 <input
                   type="text"
                   placeholder="Nome"
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                 />
 
                 <input
                   type="number"
                   placeholder="Idade"
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                   value={formData.idade}
                   onChange={(e) => handleChange('idade', e.target.value)}
                 />
 
                 <select
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                   value={formData.genero}
                   onChange={(e) => handleChange('genero', e.target.value)}
                 >
@@ -126,7 +126,7 @@ export default function RastreioSaudePrototype() {
                   <option>Mulher trans</option>
                 </select>
 
-                <select className="border rounded-2xl p-3">
+                <select className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition">
                   <option>Sexualidade</option>
                   <option>Heterossexual</option>
                   <option>Homossexual MSM</option>
@@ -137,11 +137,11 @@ export default function RastreioSaudePrototype() {
             </section>
 
             {/* Hábitos */}
-            <section>
-              <h2 className="text-xl font-semibold mb-4">Hábitos de Vida</h2>
+            <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h2 className="text-2xl font-semibold mb-5 text-gray-800">Hábitos de Vida</h2>
               <div className="grid md:grid-cols-2 gap-4">
                 <select
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                   value={formData.tabagismo}
                   onChange={(e) => handleChange('tabagismo', e.target.value)}
                 >
@@ -154,10 +154,10 @@ export default function RastreioSaudePrototype() {
                 <input
                   type="number"
                   placeholder="Quantos cigarros por dia?"
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                 />
 
-                <select className="border rounded-2xl p-3">
+                <select className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition">
                   <option>Etilismo</option>
                   <option>Não bebo</option>
                   <option>Bebo ocasionalmente</option>
@@ -167,14 +167,14 @@ export default function RastreioSaudePrototype() {
                 <input
                   type="text"
                   placeholder="Frequência e quantidade de bebida"
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                 />
               </div>
             </section>
 
             {/* Histórico familiar */}
-            <section>
-              <h2 className="text-xl font-semibold mb-4">Histórico Familiar</h2>
+            <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h2 className="text-2xl font-semibold mb-5 text-gray-800">Histórico Familiar</h2>
               <p className="text-sm text-gray-500 mb-3">
                 Existem casos de câncer em parentes de primeiro grau?
               </p>
@@ -206,12 +206,12 @@ export default function RastreioSaudePrototype() {
             </section>
 
             {/* Sexualidade */}
-            <section>
-              <h2 className="text-xl font-semibold mb-4">Saúde Sexual</h2>
+            <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h2 className="text-2xl font-semibold mb-5 text-gray-800">Saúde Sexual</h2>
 
               <div className="space-y-4">
                 <select
-                  className="border rounded-2xl p-3 w-full"
+                  className="border border-gray-200 rounded-2xl p-3 w-full focus:outline-none focus:ring-2 focus:ring-black transition"
                   value={formData.sexualmenteAtivo}
                   onChange={(e) => handleChange('sexualmenteAtivo', e.target.value)}
                 >
@@ -224,13 +224,13 @@ export default function RastreioSaudePrototype() {
                   <input
                     type="number"
                     placeholder="Número de parceiros nos últimos 2 anos"
-                    className="border rounded-2xl p-3"
+                    className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                     value={formData.parceiros}
                     onChange={(e) => handleChange('parceiros', e.target.value)}
                   />
 
                   <select
-                    className="border rounded-2xl p-3"
+                    className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                     value={formData.camisinha}
                     onChange={(e) => handleChange('camisinha', e.target.value)}
                   >
@@ -242,14 +242,14 @@ export default function RastreioSaudePrototype() {
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-4">
-                  <select className="border rounded-2xl p-3">
+                  <select className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition">
                     <option>Uso de PrEP</option>
                     <option>Sim</option>
                     <option>Não</option>
                     <option>Não sei o que é</option>
                   </select>
 
-                  <select className="border rounded-2xl p-3">
+                  <select className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition">
                     <option>Uso de PEP</option>
                     <option>Sim</option>
                     <option>Não</option>
@@ -283,11 +283,11 @@ export default function RastreioSaudePrototype() {
             </section>
 
             {/* Contracepção */}
-            <section>
-              <h2 className="text-xl font-semibold mb-4">Contracepção</h2>
+            <section className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h2 className="text-2xl font-semibold mb-5 text-gray-800">Contracepção</h2>
 
               <div className="grid md:grid-cols-2 gap-4">
-                <select className="border rounded-2xl p-3">
+                <select className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition">
                   <option>Usa contraceptivos?</option>
                   <option>Sim</option>
                   <option>Não</option>
@@ -296,7 +296,7 @@ export default function RastreioSaudePrototype() {
                 <input
                   type="text"
                   placeholder="Quais métodos?"
-                  className="border rounded-2xl p-3"
+                  className="border border-gray-200 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-black transition"
                 />
 
                 <select className="border rounded-2xl p-3 md:col-span-2">
@@ -308,30 +308,30 @@ export default function RastreioSaudePrototype() {
               </div>
             </section>
 
-            <button className="w-full bg-black text-white rounded-2xl py-4 text-lg font-semibold hover:opacity-90 transition">
+            <button className="w-full bg-black text-white rounded-2xl py-4 text-lg font-semibold hover:scale-[1.01] hover:opacity-90 transition-all shadow-lg">
               Ver minhas recomendações
             </button>
           </div>
         </div>
 
         {/* RESULTADOS */}
-        <div className="bg-white rounded-3xl shadow-lg p-6 h-fit sticky top-6">
-          <h2 className="text-2xl font-bold mb-4">Resultados Esperados</h2>
+        <div className="bg-gradient-to-br from-gray-900 to-black text-white rounded-3xl shadow-2xl p-8 h-fit sticky top-6">
+          <h2 className="text-3xl font-bold mb-6">Resultados Personalizados</h2>
 
           <div className="space-y-4">
             {recommendations.map((item) => (
-              <div key={item.title} className="border rounded-2xl p-4">
-                <h3 className="font-semibold text-lg mb-1">{item.title}</h3>
-                <p className="text-sm text-gray-500 mb-2">{item.criteria}</p>
+              <div key={item.title} className="bg-white/10 backdrop-blur border border-white/10 rounded-2xl p-5">
+                <h3 className="font-semibold text-xl mb-2">{item.title}</h3>
+                <p className="text-sm text-gray-300 mb-2">{item.criteria}</p>
                 <p className="text-sm">{item.recommendation}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-6 border-t pt-4">
+          <div className="mt-8 border-t border-white/20 pt-6">
             <h3 className="font-semibold text-lg mb-3">Roda da Prevenção</h3>
 
-            <ul className="space-y-2 text-sm text-gray-700 list-disc pl-5">
+            <ul className="space-y-3 text-sm text-gray-200 list-disc pl-5">
               <li>Usar preservativo.</li>
               <li>Vacinar-se contra HAV, HBV e HPV.</li>
               <li>Conhecer o status sorológico das parcerias.</li>
